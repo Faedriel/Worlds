@@ -1,6 +1,6 @@
 # Fae’s Blender Worlds
 
-Explore **30 character-free Blender environments** from Fae’s finished artworks. Visit the submerged Mermaid temple, the Hounds nave, or the garden beneath Mars in Anima Mundi. Bring your own avatar or explore on your own.
+Explore **49 character-free Blender environments** from Fae’s artworks. Visit the submerged Mermaid temple, the Hounds nave, or the garden beneath Mars in Anima Mundi. Bring your own avatar or explore on your own.
 
 ![The scenery of Fae’s worlds](worlds-poster.jpg)
 
@@ -44,6 +44,25 @@ To use the included browser explorer, download or clone this repository, run `py
 | Nacre | The nautilus chamber | [3D · 4.4 MB](worlds/nautilus-chamber/scene.glb) · [Still](worlds/nautilus-chamber/preview.jpg) |
 | Satyr | The satyrs’ moonlit ring | [3D · 10.1 MB](worlds/satyr-clearing/scene.glb) · [Still](worlds/satyr-clearing/preview.jpg) |
 | Noctua | The snowbound rooftop | [3D · 2.6 MB](worlds/noctua-rooftop/scene.glb) · [Still](worlds/noctua-rooftop/preview.jpg) |
+| The Oracle II | The Wonderland nave | [3D · 10.2 MB](worlds/wonderland-nave/scene.glb) · [Still](worlds/wonderland-nave/preview.jpg) |
+| The Marionettist | The night gallery | [3D · 18.2 MB](worlds/night-gallery/scene.glb) · [Still](worlds/night-gallery/preview.jpg) |
+| Porcelain War II | The loggia and pool | [3D · 16.4 MB](worlds/porcelain-loggia/scene.glb) · [Still](worlds/porcelain-loggia/preview.jpg) |
+| Scheherazade | The palace water court | [3D · 30.1 MB](worlds/palace-water-court/scene.glb) · [Still](worlds/palace-water-court/preview.jpg) |
+| Minuit | The zinc roofs of Paris | [3D · 21.2 MB](worlds/paris-roofs/scene.glb) · [Still](worlds/paris-roofs/preview.jpg) |
+| Neon | The neon alley | [3D · 22.1 MB](worlds/neon-alley/scene.glb) · [Still](worlds/neon-alley/preview.jpg) |
+| Piscine | The night pool | [3D · 7.7 MB](worlds/night-pool/scene.glb) · [Still](worlds/night-pool/preview.jpg) |
+| Caldera | The white village | [3D · 8.2 MB](worlds/white-village/scene.glb) · [Still](worlds/white-village/preview.jpg) |
+| Fae of the Grove · The Hind | The grove pool | [3D · 22.7 MB](worlds/grove-pool/scene.glb) · [Still](worlds/grove-pool/preview.jpg) |
+| Codex | The round library | [3D · 15.9 MB](worlds/round-library/scene.glb) · [Still](worlds/round-library/preview.jpg) |
+| Galerie | The long gallery | [3D · 6.9 MB](worlds/long-gallery/scene.glb) · [Still](worlds/long-gallery/preview.jpg) |
+| Full House · The Nine Rooms | The nine rooms | [3D · 35.6 MB](worlds/nine-rooms/scene.glb) · [Still](worlds/nine-rooms/preview.jpg) |
+| The Relay Room | The transmission hall | [3D · 11.5 MB](worlds/transmission-hall/scene.glb) · [Still](worlds/transmission-hall/preview.jpg) |
+| Der Spiegel | The mirror room | [3D · 13.2 MB](worlds/mirror-room/scene.glb) · [Still](worlds/mirror-room/preview.jpg) |
+| Throne | The rose-window hall | [3D · 6.3 MB](worlds/rose-window-hall/scene.glb) · [Still](worlds/rose-window-hall/preview.jpg) |
+| Crucifix II | The chapel of the rood | [3D · 19.9 MB](worlds/rood-chapel/scene.glb) · [Still](worlds/rood-chapel/preview.jpg) |
+| Velum Interpositum | The drowned colonnade | [3D · 14.9 MB](worlds/drowned-colonnade/scene.glb) · [Still](worlds/drowned-colonnade/preview.jpg) |
+| Chess | The sky chessboard | [3D · 1.3 MB](worlds/sky-chessboard/scene.glb) · [Still](worlds/sky-chessboard/preview.jpg) |
+| Liberty | The Ratte | [3D · 30.1 MB](worlds/ratte/scene.glb) · [Still](worlds/ratte/preview.jpg) |
 
 ### For agents
 
