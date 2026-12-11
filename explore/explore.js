@@ -67,7 +67,7 @@ function chooseView(w,g){
 }
 async function openWorld(id){
  const w=worlds.find(w=>w.id===id)||worlds[0];const seq=++generation;opened=w;$('world').value=w.id;key.intensity=1.75;hemi.intensity=1.45;rim.intensity=.8;
- history.replaceState(null,'',new URL('?world='+encodeURIComponent(w.id),location.href));document.title=w.title+' · Fae’s worlds';$('title').textContent=w.title;$('desc').textContent=w.description||w.desc||w.work||'';
+ history.replaceState(null,'',new URL('?world='+encodeURIComponent(w.id),location.href));document.title=w.title+' · Fae’s Blender Worlds';$('title').textContent=w.title;$('desc').textContent=w.description||w.desc||w.work||'';
  $('plate').src=asset(w.preview);$('plate').alt=w.title+' in the original artwork lighting';$('original').href=asset(w.preview);
  $('download').href=asset(w.file);$('download').setAttribute('download','');$('count').textContent='';info('Opening '+w.title+'…');
  if(model){scene.remove(model);dispose(model);model=null;}if(body){scene.remove(body);body=null;}

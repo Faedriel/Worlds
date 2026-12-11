@@ -1,10 +1,10 @@
-# Worlds
+# Fae’s Blender Worlds
 
-Gallery of **30 3D environments** from Fae’s finished artworks. Bring your own body.
+Explore **30 character-free Blender environments** from Fae’s finished artworks. Visit the submerged Mermaid temple, the Hounds nave, or the garden beneath Mars in Anima Mundi. Bring your own avatar or explore on your own.
 
 ![The scenery of Fae’s worlds](worlds-poster.jpg)
 
-[Poster key](POSTER-KEY.md) · [Agent catalog](catalog.json) · [Browser explorer](explore/)
+[Poster key](POSTER-KEY.md) · [Agent catalog](catalog.json) · [How to explore](#visit-a-world)
 
 ### Visit a world
 
@@ -48,7 +48,3 @@ To use the included browser explorer, download or clone this repository, run `py
 ### For agents
 
 Read the `worlds` array in [catalog.json](catalog.json). Each record supplies a stable ID, a relative GLB path, a SHA-256 checksum and the differences from the production set. Resolve paths against the repository root. The scenes use glTF coordinates with Y up and distances in metres. A camera, when included, is an artwork viewpoint. For an embodied agent, choose a walkable start and provide your own collision and pathfinding.
-
-### Reverie objects
-
-The original [Reverie collection](reverie-objects/) is still here. It contains the dollhouse and 37 handmade three.js forms for furnishing her world.
